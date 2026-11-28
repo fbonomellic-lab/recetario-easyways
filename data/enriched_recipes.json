@@ -2138,6 +2138,31 @@
     "enriched_on": "2026-11-05"
   },
   {
+    "id": "cl:churrasca",
+    "title": "Churrasca",
+    "country": "CL",
+    "source_url": "https://easyways.cl/blogs/recetas/churrasca",
+    "machine": null,
+    "original_ingredients": [
+      "250 ml Agua",
+      "80 g Manteca vegetal o mantequilla",
+      "470 g Harina de trigo sin polvos",
+      "1 cucharadita Sal",
+      "1 cucharadita Polvos de hornear"
+    ],
+    "ingredients_display": [
+      "250 ml Agua",
+      "80 g Manteca vegetal o mantequilla",
+      "470 g Harina de trigo sin polvos",
+      "1 cucharadita Sal",
+      "1 cucharadita Polvos de hornear"
+    ],
+    "extraction_method": "jsonld",
+    "ingredient_filter_ready": false,
+    "first_seen": "2026-11-28",
+    "enriched_on": "2026-11-28"
+  },
+  {
     "id": "cl:churros-1",
     "title": "Churros",
     "country": "CL",
@@ -10160,5 +10185,354 @@
     "ingredient_filter_ready": false,
     "first_seen": "2026-10-23",
     "enriched_on": "2026-11-27"
+  },
+  {
+    "id": "cl:torta-de-brownie-1",
+    "title": "Torta de brownie",
+    "country": "CL",
+    "source_url": "https://easyways.cl/blogs/recetas/torta-de-brownie-1",
+    "machine": null,
+    "original_ingredients": [
+      "225 g Nueces",
+      "225 g Chocolate amargo picado",
+      "225 g Azúcar",
+      "3 Huevos",
+      "150 g Mantequilla a temperatura ambiente",
+      "105 g Harina sin polvos de hornear",
+      "1 pizca Sal",
+      "3 Claras de huevo",
+      "270 g Azúcar",
+      "100 ml Agua",
+      "650 g Manjar",
+      "Frutas para decorar"
+    ],
+    "ingredients_display": [
+      "225 g Nueces",
+      "225 g Chocolate amargo picado",
+      "225 g Azúcar",
+      "3 Huevos",
+      "150 g Mantequilla a temperatura ambiente",
+      "105 g Harina sin polvos de hornear",
+      "1 pizca Sal",
+      "3 Claras de huevo",
+      "270 g Azúcar",
+      "100 ml Agua",
+      "650 g Manjar",
+      "Frutas para decorar"
+    ],
+    "extraction_method": "jsonld",
+    "ingredient_filter_ready": false,
+    "first_seen": "2026-10-23",
+    "enriched_on": "2026-11-28"
+  },
+  {
+    "id": "cl:torta-de-chocolate-rellena-con-helado",
+    "title": "Torta de chocolate rellena con helado",
+    "country": "CL",
+    "source_url": "https://easyways.cl/blogs/recetas/torta-de-chocolate-rellena-con-helado",
+    "machine": null,
+    "original_ingredients": [
+      "150 g Harina integral",
+      "80 g Arándanos",
+      "80 g Frambuesas",
+      "8 Huevos",
+      "60 g Tagatosa",
+      "50 g Cacao amargo",
+      "20 g Polvos de hornear",
+      "20 ml Esencia de vainilla",
+      "Helado de vainilla para rellenar"
+    ],
+    "ingredients_display": [
+      "150 g Harina integral",
+      "80 g Arándanos",
+      "80 g Frambuesas",
+      "8 Huevos",
+      "60 g Tagatosa",
+      "50 g Cacao amargo",
+      "20 g Polvos de hornear",
+      "20 ml Esencia de vainilla",
+      "Helado de vainilla para rellenar"
+    ],
+    "extraction_method": "jsonld",
+    "ingredient_filter_ready": false,
+    "first_seen": "2026-10-23",
+    "enriched_on": "2026-11-28"
+  },
+  {
+    "id": "cl:torta-de-datiles-1",
+    "title": "Torta de Dátiles",
+    "country": "CL",
+    "source_url": "https://easyways.cl/blogs/recetas/torta-de-datiles-1",
+    "machine": null,
+    "original_ingredients": [
+      "550 g Harina sin polvos de hornear",
+      "500 ml Agua hirviendo",
+      "450 g Dátiles sin carozo",
+      "450 g Azúcar",
+      "450 g Mantequilla",
+      "120 g Nueces",
+      "100 g Maicena",
+      "2 Huevos",
+      "2 cucharadita Polvo de hornear",
+      "2 cucharadita Bicarbonato",
+      "2 cucharadita Sal",
+      "2 cucharadita Vainilla",
+      "10 cucharada Azúcar rubia",
+      "4 cucharada Mantequilla",
+      "4 cucharada Crema de leche",
+      "50 g Nueces"
+    ],
+    "ingredients_display": [
+      "550 g Harina sin polvos de hornear",
+      "500 ml Agua hirviendo",
+      "450 g Dátiles sin carozo",
+      "450 g Azúcar",
+      "450 g Mantequilla",
+      "120 g Nueces",
+      "100 g Maicena",
+      "2 Huevos",
+      "2 cucharadita Polvo de hornear",
+      "2 cucharadita Bicarbonato",
+      "2 cucharadita Sal",
+      "2 cucharadita Vainilla",
+      "10 cucharada Azúcar rubia",
+      "4 cucharada Mantequilla",
+      "4 cucharada Crema de leche",
+      "50 g Nueces"
+    ],
+    "extraction_method": "jsonld",
+    "ingredient_filter_ready": false,
+    "first_seen": "2026-10-23",
+    "enriched_on": "2026-11-28"
+  },
+  {
+    "id": "cl:torta-de-hojarasca",
+    "title": "Torta de hojarasca",
+    "country": "CL",
+    "source_url": "https://easyways.cl/blogs/recetas/torta-de-hojarasca",
+    "machine": null,
+    "original_ingredients": [
+      "250 g Harina sin polvos de hornear",
+      "6 Yema de huevo",
+      "100 ml Pisco 35º",
+      "500 g Manjar"
+    ],
+    "ingredients_display": [
+      "250 g Harina sin polvos de hornear",
+      "6 Yema de huevo",
+      "100 ml Pisco 35º",
+      "500 g Manjar"
+    ],
+    "extraction_method": "jsonld",
+    "ingredient_filter_ready": false,
+    "first_seen": "2026-10-23",
+    "enriched_on": "2026-11-28"
+  },
+  {
+    "id": "cl:torta-de-panqueque-trufa",
+    "title": "Torta de panqueque trufa",
+    "country": "CL",
+    "source_url": "https://easyways.cl/blogs/recetas/torta-de-panqueque-trufa",
+    "machine": null,
+    "original_ingredients": [
+      "600 g Chocolate negro picado",
+      "400 g Crema",
+      "50 ml Cognac (opcional)",
+      "50 g Azúcar",
+      "100 ml Agua",
+      "1 cucharadita Cognac (opcional)",
+      "225 g Harina sin polvos de hornear",
+      "25 g Cacao amargo en polvo",
+      "5 g Polvos de hornear",
+      "250 g Mantequilla a temperatura ambiente",
+      "250 g Azúcar",
+      "4 Huevos grandes",
+      "250 g mazapán",
+      "Azúcar flor para espolvorear",
+      "500 g mermelada de frambuesa"
+    ],
+    "ingredients_display": [
+      "600 g Chocolate negro picado",
+      "400 g Crema",
+      "50 ml Cognac (opcional)",
+      "50 g Azúcar",
+      "100 ml Agua",
+      "1 cucharadita Cognac (opcional)",
+      "225 g Harina sin polvos de hornear",
+      "25 g Cacao amargo en polvo",
+      "5 g Polvos de hornear",
+      "250 g Mantequilla a temperatura ambiente",
+      "250 g Azúcar",
+      "4 Huevos grandes",
+      "250 g mazapán",
+      "Azúcar flor para espolvorear",
+      "500 g mermelada de frambuesa"
+    ],
+    "extraction_method": "jsonld",
+    "ingredient_filter_ready": false,
+    "first_seen": "2026-10-23",
+    "enriched_on": "2026-11-28"
+  },
+  {
+    "id": "cl:torta-de-trufas-de-chocolate",
+    "title": "Torta de trufas de chocolate",
+    "country": "CL",
+    "source_url": "https://easyways.cl/blogs/recetas/torta-de-trufas-de-chocolate",
+    "machine": null,
+    "original_ingredients": [
+      "500 ml Crema muy fría",
+      "500 g Chocolate amargo trozado",
+      "7.5 g Gelatina sin sabor disuelta en 50 ml de agua tibia",
+      "140 g Galletas de champaña",
+      "200 ml Agua tibia para remojar",
+      "120 ml Ron dorado",
+      "50 g Azúcar",
+      "100 g Glucosa líquida"
+    ],
+    "ingredients_display": [
+      "500 ml Crema muy fría",
+      "500 g Chocolate amargo trozado",
+      "7.5 g Gelatina sin sabor disuelta en 50 ml de agua tibia",
+      "140 g Galletas de champaña",
+      "200 ml Agua tibia para remojar",
+      "120 ml Ron dorado",
+      "50 g Azúcar",
+      "100 g Glucosa líquida"
+    ],
+    "extraction_method": "jsonld",
+    "ingredient_filter_ready": false,
+    "first_seen": "2026-10-23",
+    "enriched_on": "2026-11-28"
+  },
+  {
+    "id": "cl:torta-zanahoria-nuez-sin-gluten-1",
+    "title": "Torta Zanahoria Nuez Sin Gluten",
+    "country": "CL",
+    "source_url": "https://easyways.cl/blogs/recetas/torta-zanahoria-nuez-sin-gluten-1",
+    "machine": null,
+    "original_ingredients": [
+      "375 g Zanahoria",
+      "165 g Nueces",
+      "3 Huevos",
+      "1 cucharada Esencia de vainilla",
+      "265 ml Aceite Vegetal Natura",
+      "330 g Harina sin gluten",
+      "25 g Polvos de hornear"
+    ],
+    "ingredients_display": [
+      "375 g Zanahoria",
+      "165 g Nueces",
+      "3 Huevos",
+      "1 cucharada Esencia de vainilla",
+      "265 ml Aceite Vegetal Natura",
+      "330 g Harina sin gluten",
+      "25 g Polvos de hornear"
+    ],
+    "extraction_method": "jsonld",
+    "ingredient_filter_ready": false,
+    "first_seen": "2026-10-23",
+    "enriched_on": "2026-11-28"
+  },
+  {
+    "id": "cl:tortillas-de-quinoa-libres-de-gluten-1",
+    "title": "Tortillas de quinoa libres de gluten",
+    "country": "CL",
+    "source_url": "https://easyways.cl/blogs/recetas/tortillas-de-quinoa-libres-de-gluten-1",
+    "machine": null,
+    "original_ingredients": [
+      "300 g Quinoa",
+      "600 ml Agua",
+      "1/2 cucharadita Sal",
+      "45 ml Aceite de oliva Natura®",
+      "Aceite vegetal Natura (el necesario para cocer las tortillas)"
+    ],
+    "ingredients_display": [
+      "300 g Quinoa",
+      "600 ml Agua",
+      "1/2 cucharadita Sal",
+      "45 ml Aceite de oliva Natura®",
+      "Aceite vegetal Natura (el necesario para cocer las tortillas)"
+    ],
+    "extraction_method": "jsonld",
+    "ingredient_filter_ready": false,
+    "first_seen": "2026-10-23",
+    "enriched_on": "2026-11-28"
+  },
+  {
+    "id": "cl:tortillas-para-tacos-2",
+    "title": "Tortillas para tacos",
+    "country": "CL",
+    "source_url": "https://easyways.cl/blogs/recetas/tortillas-para-tacos-2",
+    "machine": null,
+    "original_ingredients": [
+      "200 g Harina integral",
+      "140 ml Agua",
+      "20 g Semillas de chía",
+      "Sal"
+    ],
+    "ingredients_display": [
+      "200 g Harina integral",
+      "140 ml Agua",
+      "20 g Semillas de chía",
+      "Sal"
+    ],
+    "extraction_method": "jsonld",
+    "ingredient_filter_ready": false,
+    "first_seen": "2026-10-23",
+    "enriched_on": "2026-11-28"
+  },
+  {
+    "id": "cl:tortillas-para-tacos-sin-gluten",
+    "title": "Tortillas para tacos sin gluten",
+    "country": "CL",
+    "source_url": "https://easyways.cl/blogs/recetas/tortillas-para-tacos-sin-gluten",
+    "machine": null,
+    "original_ingredients": [
+      "Aceite de oliva para dorar",
+      "Orégano",
+      "Sal",
+      "500 ml Agua",
+      "350 g Harina de maíz"
+    ],
+    "ingredients_display": [
+      "Aceite de oliva para dorar",
+      "Orégano",
+      "Sal",
+      "500 ml Agua",
+      "350 g Harina de maíz"
+    ],
+    "extraction_method": "jsonld",
+    "ingredient_filter_ready": false,
+    "first_seen": "2026-10-23",
+    "enriched_on": "2026-11-28"
+  },
+  {
+    "id": "cl:tortitas-o-pancakes",
+    "title": "Tortitas o pancakes",
+    "country": "CL",
+    "source_url": "https://easyways.cl/blogs/recetas/tortitas-o-pancakes",
+    "machine": null,
+    "original_ingredients": [
+      "30 g Azúcar",
+      "2 g Sal",
+      "50 ml Aceite",
+      "300 ml Leche",
+      "200 g Harina sin polvos de hornear",
+      "10 g Polvos de hornear",
+      "2 Huevos"
+    ],
+    "ingredients_display": [
+      "30 g Azúcar",
+      "2 g Sal",
+      "50 ml Aceite",
+      "300 ml Leche",
+      "200 g Harina sin polvos de hornear",
+      "10 g Polvos de hornear",
+      "2 Huevos"
+    ],
+    "extraction_method": "jsonld",
+    "ingredient_filter_ready": false,
+    "first_seen": "2026-10-23",
+    "enriched_on": "2026-11-28"
   }
 ]

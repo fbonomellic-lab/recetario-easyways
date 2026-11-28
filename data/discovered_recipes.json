@@ -112,6 +112,14 @@
     "first_seen": "2026-11-15"
   },
   {
+    "id": "ar:bizcocho-de-peras-y-nueces",
+    "title": "Bizcocho de peras y nueces \n                         Masas / Queques / Panes, Nutrirecetas, Nuevas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/bizcocho-de-peras-y-nueces",
+    "first_seen": "2026-11-28"
+  },
+  {
     "id": "ar:bizcocho-de-pina",
     "title": "Bizcocho de piña \n                         Masas / Queques / Panes",
     "country": "AR",
@@ -486,6 +494,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/frapuccino",
     "first_seen": "2026-11-14"
+  },
+  {
+    "id": "ar:frosting-de-mantequilla",
+    "title": "Frosting de mantequilla \n                         Mermeladas / Dulces",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/frosting-de-mantequilla",
+    "first_seen": "2026-11-28"
   },
   {
     "id": "ar:frutilla-sour",
@@ -904,6 +920,14 @@
     "first_seen": "2026-11-07"
   },
   {
+    "id": "ar:mousse-de-maracuya",
+    "title": "Mousse de maracuyá \n                         Postres",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/mousse-de-maracuya",
+    "first_seen": "2026-11-28"
+  },
+  {
     "id": "ar:muffins-de-arandanos",
     "title": "Muffins de arándanos \n                         Masas / Queques / Panes",
     "country": "AR",
@@ -1094,6 +1118,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/peras-al-vino-tinto-sin-azucar",
     "first_seen": "2026-11-07"
+  },
+  {
+    "id": "ar:pie-de-limon",
+    "title": "Pie de limón \n                         Postres",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pie-de-limon",
+    "first_seen": "2026-11-28"
   },
   {
     "id": "ar:pimentones-rellenos-de-quinoa-tricolor",
@@ -2174,6 +2206,14 @@
     "machine": null,
     "source_url": "https://easyways.cl/blogs/recetas/chupe-de-mariscos",
     "first_seen": "2026-10-23"
+  },
+  {
+    "id": "cl:churrasca",
+    "title": "Churrasca",
+    "country": "CL",
+    "machine": null,
+    "source_url": "https://easyways.cl/blogs/recetas/churrasca",
+    "first_seen": "2026-11-28"
   },
   {
     "id": "cl:churros-1",
