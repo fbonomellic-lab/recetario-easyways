@@ -224,6 +224,14 @@
     "first_seen": "2026-11-16"
   },
   {
+    "id": "ar:chimichurri",
+    "title": "Chimichurri \n                         Entradas / Salsas / Aperitivos, Nutrirecetas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/chimichurri",
+    "first_seen": "2026-11-29"
+  },
+  {
     "id": "ar:cocadas-saludables",
     "title": "Cocadas saludables \n                         Masas / Queques / Panes, Mermeladas / Dulces, Nutrirecetas, Nuevas",
     "country": "AR",
@@ -390,6 +398,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/dulce-de-membrillo",
     "first_seen": "2026-11-24"
+  },
+  {
+    "id": "ar:empanada-integral-de-carne",
+    "title": "Empanada integral de carne \n                         Entradas / Salsas / Aperitivos",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/empanada-integral-de-carne",
+    "first_seen": "2026-11-29"
   },
   {
     "id": "ar:empanadas-veggie",
@@ -1112,6 +1128,14 @@
     "first_seen": "2026-10-26"
   },
   {
+    "id": "ar:pebre",
+    "title": "Pebre \n                         Sólo un Paso, Entradas / Salsas / Aperitivos, Comida chilena",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pebre",
+    "first_seen": "2026-11-29"
+  },
+  {
     "id": "ar:peras-al-vino-tinto-sin-azucar",
     "title": "Peras al vino tinto sin azúcar \n                         Postres, Nutrirecetas",
     "country": "AR",
@@ -1448,6 +1472,14 @@
     "first_seen": "2026-11-17"
   },
   {
+    "id": "ar:sopaipillas-con-chancaca",
+    "title": "Sopaipillas con chancaca \n                         Masas / Queques / Panes, Comida chilena",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/sopaipillas-con-chancaca",
+    "first_seen": "2026-11-29"
+  },
+  {
     "id": "ar:sorbete-de-limon",
     "title": "Sorbete de limón \n                         Postres",
     "country": "AR",
@@ -1526,6 +1558,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/tarta-de-acelga",
     "first_seen": "2026-11-16"
+  },
+  {
+    "id": "ar:tarta-de-manzana",
+    "title": "Tarta de manzana \n                         Postres",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/tarta-de-manzana",
+    "first_seen": "2026-11-29"
   },
   {
     "id": "ar:tarta-de-maracuya",

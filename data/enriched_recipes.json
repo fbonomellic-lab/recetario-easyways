@@ -10534,5 +10534,289 @@
     "ingredient_filter_ready": false,
     "first_seen": "2026-10-23",
     "enriched_on": "2026-11-28"
+  },
+  {
+    "id": "cl:turron-de-chocolate-y-naranja",
+    "title": "Turrón de chocolate y naranja",
+    "country": "CL",
+    "source_url": "https://easyways.cl/blogs/recetas/turron-de-chocolate-y-naranja",
+    "machine": null,
+    "original_ingredients": [
+      "250 g Chocolate de leche trozado",
+      "250 g Chocolate amargo trozado",
+      "200 g Naranjas confitadas trozadas",
+      "80 g Manteca",
+      "50 g Almendras laminadas"
+    ],
+    "ingredients_display": [
+      "250 g Chocolate de leche trozado",
+      "250 g Chocolate amargo trozado",
+      "200 g Naranjas confitadas trozadas",
+      "80 g Manteca",
+      "50 g Almendras laminadas"
+    ],
+    "extraction_method": "jsonld",
+    "ingredient_filter_ready": false,
+    "first_seen": "2026-10-23",
+    "enriched_on": "2026-11-29"
+  },
+  {
+    "id": "cl:turron-de-tahini",
+    "title": "Turrón de tahini",
+    "country": "CL",
+    "source_url": "https://easyways.cl/blogs/recetas/turron-de-tahini",
+    "machine": null,
+    "original_ingredients": [
+      "150 g Chocolate 70% cacao sin azúcar trozado",
+      "50 g Tahina (pasta de sésamo)",
+      "15 g Aceite de coco",
+      "5 g Sésamo"
+    ],
+    "ingredients_display": [
+      "150 g Chocolate 70% cacao sin azúcar trozado",
+      "50 g Tahina (pasta de sésamo)",
+      "15 g Aceite de coco",
+      "5 g Sésamo"
+    ],
+    "extraction_method": "jsonld",
+    "ingredient_filter_ready": false,
+    "first_seen": "2026-10-23",
+    "enriched_on": "2026-11-29"
+  },
+  {
+    "id": "cl:vinagreta",
+    "title": "Vinagreta",
+    "country": "CL",
+    "source_url": "https://easyways.cl/blogs/recetas/vinagreta",
+    "machine": null,
+    "original_ingredients": [
+      "1 cucharada Mostaza",
+      "350 ml Aceite de oliva",
+      "150 ml Vinagre",
+      "1 cucharada Orégano",
+      "Sal"
+    ],
+    "ingredients_display": [
+      "1 cucharada Mostaza",
+      "350 ml Aceite de oliva",
+      "150 ml Vinagre",
+      "1 cucharada Orégano",
+      "Sal"
+    ],
+    "extraction_method": "jsonld",
+    "ingredient_filter_ready": false,
+    "first_seen": "2026-10-23",
+    "enriched_on": "2026-11-29"
+  },
+  {
+    "id": "cl:vinagreta-balsamica-1",
+    "title": "Vinagreta balsámica",
+    "country": "CL",
+    "source_url": "https://easyways.cl/blogs/recetas/vinagreta-balsamica-1",
+    "machine": null,
+    "original_ingredients": [
+      "100 ml Aceite de maravilla",
+      "100 ml Aceite de oliva",
+      "30 ml Aceto balsámico",
+      "2 cucharadas Miel",
+      "1 cucharadita Ciboulette picado",
+      "1 cucharadita Sal"
+    ],
+    "ingredients_display": [
+      "100 ml Aceite de maravilla",
+      "100 ml Aceite de oliva",
+      "30 ml Aceto balsámico",
+      "2 cucharadas Miel",
+      "1 cucharadita Ciboulette picado",
+      "1 cucharadita Sal"
+    ],
+    "extraction_method": "jsonld",
+    "ingredient_filter_ready": false,
+    "first_seen": "2026-10-23",
+    "enriched_on": "2026-11-29"
+  },
+  {
+    "id": "cl:vinagreta-de-aceto-con-vino",
+    "title": "Vinagreta de aceto con vino",
+    "country": "CL",
+    "source_url": "https://easyways.cl/blogs/recetas/vinagreta-de-aceto-con-vino",
+    "machine": null,
+    "original_ingredients": [
+      "500 ml Aceto balsámico",
+      "500 ml Vino tinto",
+      "500 g Azúcar rubia"
+    ],
+    "ingredients_display": [
+      "500 ml Aceto balsámico",
+      "500 ml Vino tinto",
+      "500 g Azúcar rubia"
+    ],
+    "extraction_method": "jsonld",
+    "ingredient_filter_ready": false,
+    "first_seen": "2026-10-23",
+    "enriched_on": "2026-11-29"
+  },
+  {
+    "id": "cl:volcan-de-manjar",
+    "title": "Volcán de manjar",
+    "country": "CL",
+    "source_url": "https://easyways.cl/blogs/recetas/volcan-de-manjar",
+    "machine": null,
+    "original_ingredients": [
+      "500 g Manjar diluido con un poco de leche",
+      "170 g Mantequilla blanda",
+      "3 Huevos",
+      "3 Yema de huevo",
+      "60 g Azúcar",
+      "50 g Harina sin polvos de hornear"
+    ],
+    "ingredients_display": [
+      "500 g Manjar diluido con un poco de leche",
+      "170 g Mantequilla blanda",
+      "3 Huevos",
+      "3 Yema de huevo",
+      "60 g Azúcar",
+      "50 g Harina sin polvos de hornear"
+    ],
+    "extraction_method": "jsonld",
+    "ingredient_filter_ready": false,
+    "first_seen": "2026-10-23",
+    "enriched_on": "2026-11-29"
+  },
+  {
+    "id": "cl:waffles-1",
+    "title": "Waffles",
+    "country": "CL",
+    "source_url": "https://easyways.cl/blogs/recetas/waffles-1",
+    "machine": null,
+    "original_ingredients": [
+      "210 ml Leche",
+      "100 g Mantequilla derretida",
+      "250 g Harina",
+      "2 Huevos",
+      "4 cucharadas Azúcar",
+      "1 cucharadita Polvos de hornear",
+      "1 cucharadita Esencia de vainilla",
+      "1 pizca Sal",
+      "Azúcar flor para decorar"
+    ],
+    "ingredients_display": [
+      "210 ml Leche",
+      "100 g Mantequilla derretida",
+      "250 g Harina",
+      "2 Huevos",
+      "4 cucharadas Azúcar",
+      "1 cucharadita Polvos de hornear",
+      "1 cucharadita Esencia de vainilla",
+      "1 pizca Sal",
+      "Azúcar flor para decorar"
+    ],
+    "extraction_method": "jsonld",
+    "ingredient_filter_ready": false,
+    "first_seen": "2026-10-23",
+    "enriched_on": "2026-11-29"
+  },
+  {
+    "id": "cl:whisky-sour-1",
+    "title": "Whisky Sour",
+    "country": "CL",
+    "source_url": "https://easyways.cl/blogs/recetas/whisky-sour-1",
+    "machine": null,
+    "original_ingredients": [
+      "600 ml Whisky",
+      "200 ml Jugo de limón",
+      "150 ml Goma líquida",
+      "1 Clara de huevo"
+    ],
+    "ingredients_display": [
+      "600 ml Whisky",
+      "200 ml Jugo de limón",
+      "150 ml Goma líquida",
+      "1 Clara de huevo"
+    ],
+    "extraction_method": "jsonld",
+    "ingredient_filter_ready": false,
+    "first_seen": "2026-10-23",
+    "enriched_on": "2026-11-29"
+  },
+  {
+    "id": "cl:wrap-de-salmon-quinoa-tomates-cherry-y-albahaca-1",
+    "title": "Wrap de salmón, quinoa, tomates cherry y albahaca",
+    "country": "CL",
+    "source_url": "https://easyways.cl/blogs/recetas/wrap-de-salmon-quinoa-tomates-cherry-y-albahaca-1",
+    "machine": null,
+    "original_ingredients": [
+      "500 g Filete de salmón",
+      "2 tazas Quinoa tricolor",
+      "1 taza Agua",
+      "1.4 taza Albahaca picada fina",
+      "45 ml Aceite de oliva",
+      "1 Yogur griego sin azúcar",
+      "1 cucharadita Jugo de limón",
+      "500 g Tomates cherry cortados en cuatro",
+      "4 a 5 Tortillas burreras",
+      "Sal",
+      "Pimienta"
+    ],
+    "ingredients_display": [
+      "500 g Filete de salmón",
+      "2 tazas Quinoa tricolor",
+      "1 taza Agua",
+      "1.4 taza Albahaca picada fina",
+      "45 ml Aceite de oliva",
+      "1 Yogur griego sin azúcar",
+      "1 cucharadita Jugo de limón",
+      "500 g Tomates cherry cortados en cuatro",
+      "4 a 5 Tortillas burreras",
+      "Sal",
+      "Pimienta"
+    ],
+    "extraction_method": "jsonld",
+    "ingredient_filter_ready": false,
+    "first_seen": "2026-10-23",
+    "enriched_on": "2026-11-29"
+  },
+  {
+    "id": "cl:zapallos-italianos-deliciosos",
+    "title": "Zapallos italianos deliciosos",
+    "country": "CL",
+    "source_url": "https://easyways.cl/blogs/recetas/zapallos-italianos-deliciosos",
+    "machine": null,
+    "original_ingredients": [
+      "130 g Cebolla pelada y trozada",
+      "70 g Pimentón rojo trozado",
+      "Perejil",
+      "40 ml Aceite",
+      "2 Tomate cortados en cuatro",
+      "1 cucharadita Azúcar",
+      "Orégano",
+      "3 Zapallo italiano trozados",
+      "350 g Choclos americanos desgranados",
+      "50 ml Crema",
+      "30 g Queso rallado",
+      "4 Huevos",
+      "Queso rallado para decorar",
+      "Mantequilla para decorar"
+    ],
+    "ingredients_display": [
+      "130 g Cebolla pelada y trozada",
+      "70 g Pimentón rojo trozado",
+      "Perejil",
+      "40 ml Aceite",
+      "2 Tomate cortados en cuatro",
+      "1 cucharadita Azúcar",
+      "Orégano",
+      "3 Zapallo italiano trozados",
+      "350 g Choclos americanos desgranados",
+      "50 ml Crema",
+      "30 g Queso rallado",
+      "4 Huevos",
+      "Queso rallado para decorar",
+      "Mantequilla para decorar"
+    ],
+    "extraction_method": "jsonld",
+    "ingredient_filter_ready": false,
+    "first_seen": "2026-10-23",
+    "enriched_on": "2026-11-29"
   }
 ]
