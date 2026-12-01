@@ -224,6 +224,14 @@
     "first_seen": "2026-11-16"
   },
   {
+    "id": "ar:cheesecake-de-chocolate-y-coco",
+    "title": "Cheesecake de chocolate y coco \n                         Postres",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/cheesecake-de-chocolate-y-coco",
+    "first_seen": "2026-12-01"
+  },
+  {
     "id": "ar:chimichurri",
     "title": "Chimichurri \n                         Entradas / Salsas / Aperitivos, Nutrirecetas",
     "country": "AR",
@@ -342,6 +350,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/crumble-de-duraznos-y-moras",
     "first_seen": "2026-11-10"
+  },
+  {
+    "id": "ar:cupcakes-decorados-de-conejo",
+    "title": "Cupcakes decorados de conejo \n                         Postres",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/cupcakes-decorados-de-conejo",
+    "first_seen": "2026-12-01"
   },
   {
     "id": "ar:cupcakes-del-terror",
@@ -1104,6 +1120,14 @@
     "first_seen": "2026-11-22"
   },
   {
+    "id": "ar:pastelera",
+    "title": "Pastelera \n                         Platos de Fondo, Comida chilena, Comida chilena, Platos de Fondo, Vegetarianos",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pastelera",
+    "first_seen": "2026-12-01"
+  },
+  {
     "id": "ar:pate-de-lentejas-al-curry",
     "title": "Paté de lentejas al curry \n                         Entradas / Salsas / Aperitivos, Nutrirecetas",
     "country": "AR",
@@ -1398,6 +1422,22 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/risotto-de-tomates-y-champinones",
     "first_seen": "2026-10-27"
+  },
+  {
+    "id": "ar:risotto-integral-al-vino-tinto",
+    "title": "Risotto integral al vino tinto \n                         Platos de Fondo, Nutrirecetas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/risotto-integral-al-vino-tinto",
+    "first_seen": "2026-12-01"
+  },
+  {
+    "id": "ar:rollo-de-queso-crema-y-pesto",
+    "title": "Rollo de queso crema y pesto  \n                         Sólo un Paso, Entradas / Salsas / Aperitivos, Navidad",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/rollo-de-queso-crema-y-pesto",
+    "first_seen": "2026-12-01"
   },
   {
     "id": "ar:salsa-alfredo-de-coliflor",
