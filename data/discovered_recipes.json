@@ -168,6 +168,14 @@
     "first_seen": "2026-11-14"
   },
   {
+    "id": "ar:caldillo-de-mariscos",
+    "title": "Caldillo de mariscos \n                         Nuevas, Platos de Fondo, Comida chilena",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/caldillo-de-mariscos",
+    "first_seen": "2026-12-02"
+  },
+  {
     "id": "ar:caldo-concentrado-en-caluga",
     "title": "Caldo concentrado en caluga \n                         Nutrirecetas, Platos de Fondo, Sopas / Cremas, Nuevas",
     "country": "AR",
@@ -270,6 +278,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/crema-de-apio",
     "first_seen": "2026-11-13"
+  },
+  {
+    "id": "ar:crema-de-brocoli-saludable",
+    "title": "Crema de brocóli saludable \n                         Sopas / Cremas, Nutrirecetas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/crema-de-brocoli-saludable",
+    "first_seen": "2026-12-02"
   },
   {
     "id": "ar:crema-de-chantilly",
@@ -1120,6 +1136,14 @@
     "first_seen": "2026-11-22"
   },
   {
+    "id": "ar:pascualina",
+    "title": "Pascualina \n                         Nuevas, Platos de Fondo, Vegetarianos",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pascualina",
+    "first_seen": "2026-12-02"
+  },
+  {
     "id": "ar:pastelera",
     "title": "Pastelera \n                         Platos de Fondo, Comida chilena, Comida chilena, Platos de Fondo, Vegetarianos",
     "country": "AR",
@@ -1608,6 +1632,14 @@
     "first_seen": "2026-11-29"
   },
   {
+    "id": "ar:tarta-de-manzanas-con-manjar",
+    "title": "Tarta de manzanas con manjar \n                         Nuevas, Postres, Navidad",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/tarta-de-manzanas-con-manjar",
+    "first_seen": "2026-12-02"
+  },
+  {
     "id": "ar:tarta-de-maracuya",
     "title": "Tarta de maracuyá \n                         Postres, Nutrirecetas",
     "country": "AR",
@@ -1718,6 +1750,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/torta-panqueque-naranja",
     "first_seen": "2026-11-27"
+  },
+  {
+    "id": "ar:tortitas-o-pancakes",
+    "title": "Tortitas o pancakes \n                         Masas / Queques / Panes",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/tortitas-o-pancakes",
+    "first_seen": "2026-12-02"
   },
   {
     "id": "ar:triffle-de-pina",
