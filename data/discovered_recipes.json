@@ -496,6 +496,14 @@
     "first_seen": "2026-11-25"
   },
   {
+    "id": "ar:fetuccini-a-la-crema",
+    "title": "Fetuccini a la crema \n                         Platos de Fondo",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/fetuccini-a-la-crema",
+    "first_seen": "2026-12-03"
+  },
+  {
     "id": "ar:figuras-de-mazapan-vegano",
     "title": "Figuras de mazapán vegano \n                         Postres",
     "country": "AR",
@@ -638,6 +646,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/galletas-tipo-oreo-sin-hornear",
     "first_seen": "2026-10-31"
+  },
+  {
+    "id": "ar:garbanzos",
+    "title": "Garbanzos \n                         Platos de Fondo, Comida chilena",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/garbanzos",
+    "first_seen": "2026-12-03"
   },
   {
     "id": "ar:gazpacho-andaluz",
@@ -1192,6 +1208,14 @@
     "first_seen": "2026-11-07"
   },
   {
+    "id": "ar:pescado-en-papel-de-aluminio",
+    "title": "Pescado en papel de aluminio \n                         Platos de Fondo, Sólo un Paso",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pescado-en-papel-de-aluminio",
+    "first_seen": "2026-12-03"
+  },
+  {
     "id": "ar:pie-de-limon",
     "title": "Pie de limón \n                         Postres",
     "country": "AR",
@@ -1206,6 +1230,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pimentones-rellenos-de-quinoa-tricolor",
     "first_seen": "2026-10-30"
+  },
+  {
+    "id": "ar:pino",
+    "title": "Pino \n                         Platos de Fondo, Comida chilena",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pino",
+    "first_seen": "2026-12-03"
   },
   {
     "id": "ar:pisco-sour-con-limon-de-pica",
