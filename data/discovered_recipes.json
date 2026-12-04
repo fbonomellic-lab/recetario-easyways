@@ -136,6 +136,14 @@
     "first_seen": "2026-10-27"
   },
   {
+    "id": "ar:brazo-de-reina-bizcocho-genoves",
+    "title": "Brazo de reina (Bizcocho genovés) \n                         Masas / Queques / Panes",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/brazo-de-reina-bizcocho-genoves",
+    "first_seen": "2026-12-04"
+  },
+  {
     "id": "ar:budin-de-atun",
     "title": "Budín de atún \n                         Platos de Fondo",
     "country": "AR",
@@ -494,6 +502,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/estofado-de-cerdo-y-champinones",
     "first_seen": "2026-11-25"
+  },
+  {
+    "id": "ar:falafel-de-garbanzos",
+    "title": "Falafel de garbanzos \n                         Nutrirecetas, Platos de Fondo, Nuevas, Nuevas, Nutrirecetas, Platos de Fondo, Vegetarianos",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/falafel-de-garbanzos",
+    "first_seen": "2026-12-04"
   },
   {
     "id": "ar:fetuccini-a-la-crema",
@@ -1192,6 +1208,14 @@
     "first_seen": "2026-10-26"
   },
   {
+    "id": "ar:pavo-relleno-con-salsa-de-cranberries",
+    "title": "Pavo relleno con salsa de cranberries \n                         Platos de Fondo, Nutrirecetas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pavo-relleno-con-salsa-de-cranberries",
+    "first_seen": "2026-12-04"
+  },
+  {
     "id": "ar:pebre",
     "title": "Pebre \n                         Sólo un Paso, Entradas / Salsas / Aperitivos, Comida chilena",
     "country": "AR",
@@ -1382,6 +1406,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/queque-de-miel",
     "first_seen": "2026-11-13"
+  },
+  {
+    "id": "ar:queque-de-naranja",
+    "title": "Queque de naranja \n                         Masas / Queques / Panes",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/queque-de-naranja",
+    "first_seen": "2026-12-04"
   },
   {
     "id": "ar:queque-de-yogur",
