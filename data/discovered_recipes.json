@@ -256,6 +256,14 @@
     "first_seen": "2026-11-29"
   },
   {
+    "id": "ar:clafouti-de-arandanos",
+    "title": "Clafouti de arándanos \n                         Postres, Nuevas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/clafouti-de-arandanos",
+    "first_seen": "2026-12-05"
+  },
+  {
     "id": "ar:cocadas-saludables",
     "title": "Cocadas saludables \n                         Masas / Queques / Panes, Mermeladas / Dulces, Nutrirecetas, Nuevas",
     "country": "AR",
@@ -888,6 +896,14 @@
     "first_seen": "2026-10-31"
   },
   {
+    "id": "ar:litmus-sour-berries",
+    "title": "Litmus sour berries \n                         Jugos / Bebidas / Tragos",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/litmus-sour-berries",
+    "first_seen": "2026-12-05"
+  },
+  {
     "id": "ar:macarons",
     "title": "Macarons \n                         Postres, Nuevas",
     "country": "AR",
@@ -1070,6 +1086,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pan-de-huevo",
     "first_seen": "2026-11-18"
+  },
+  {
+    "id": "ar:pan-de-linaza-sin-harina",
+    "title": "Pan de linaza sin harina \n                         Para Celíacos, Masas / Queques / Panes, Nutrirecetas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pan-de-linaza-sin-harina",
+    "first_seen": "2026-12-05"
   },
   {
     "id": "ar:pan-de-masa-madre",
@@ -1552,6 +1576,14 @@
     "first_seen": "2026-10-24"
   },
   {
+    "id": "ar:salsa-de-champinones",
+    "title": "Salsa de champiñones \n                         Entradas / Salsas / Aperitivos",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/salsa-de-champinones",
+    "first_seen": "2026-12-05"
+  },
+  {
     "id": "ar:salsa-de-marshmallows",
     "title": "Salsa de marshmallows \n                         Postres",
     "country": "AR",
@@ -1726,6 +1758,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/tarta-de-nuez-sin-gluten-azucar-ni-lacteos",
     "first_seen": "2026-10-24"
+  },
+  {
+    "id": "ar:tarta-de-pollo-con-choclo-y-champinon",
+    "title": "Tarta de pollo con choclo y champiñón \n                         Platos de Fondo",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/tarta-de-pollo-con-choclo-y-champinon",
+    "first_seen": "2026-12-05"
   },
   {
     "id": "ar:tarta-fria-de-salmon",
