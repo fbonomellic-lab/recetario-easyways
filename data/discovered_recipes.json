@@ -256,6 +256,14 @@
     "first_seen": "2026-11-29"
   },
   {
+    "id": "ar:chocolate-caliente-vegano-sin-azucar",
+    "title": "Chocolate caliente vegano sin azúcar \n                         Jugos / Bebidas / Tragos, Nutrirecetas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/chocolate-caliente-vegano-sin-azucar",
+    "first_seen": "2026-12-06"
+  },
+  {
     "id": "ar:clafouti-de-arandanos",
     "title": "Clafouti de arándanos \n                         Postres, Nuevas",
     "country": "AR",
@@ -582,6 +590,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/frosting-de-mantequilla",
     "first_seen": "2026-11-28"
+  },
+  {
+    "id": "ar:frozen-gin-con-frambuesas",
+    "title": "Frozen gin con frambuesas \n                         Jugos / Bebidas / Tragos",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/frozen-gin-con-frambuesas",
+    "first_seen": "2026-12-06"
   },
   {
     "id": "ar:frutilla-sour",
@@ -976,6 +992,14 @@
     "first_seen": "2026-10-29"
   },
   {
+    "id": "ar:masa-saludable-para-recetas-saladas",
+    "title": "Masa saludable para recetas saladas \n                         Masas / Queques / Panes, Nutrirecetas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/masa-saludable-para-recetas-saladas",
+    "first_seen": "2026-12-06"
+  },
+  {
     "id": "ar:medias-lunas-de-almendras",
     "title": "Medias lunas de almendras \n                         Masas / Queques / Panes, Nuevas",
     "country": "AR",
@@ -1046,6 +1070,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/noquis-de-ricota",
     "first_seen": "2026-11-23"
+  },
+  {
+    "id": "ar:noquis-de-zapallo",
+    "title": "Ñoquis de zapallo \n                         Platos de Fondo, Nutrirecetas, Vegetarianos",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/noquis-de-zapallo",
+    "first_seen": "2026-12-06"
   },
   {
     "id": "ar:nutella-casera",
@@ -1374,6 +1406,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pumpkin-spice-latte",
     "first_seen": "2026-11-19"
+  },
+  {
+    "id": "ar:pure-de-arvejas",
+    "title": "Puré de arvejas \n                         Platos de Fondo, Platos de Fondo, Vegetarianos",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pure-de-arvejas",
+    "first_seen": "2026-12-06"
   },
   {
     "id": "ar:pure-de-frutas",
