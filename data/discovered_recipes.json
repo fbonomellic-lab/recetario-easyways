@@ -280,6 +280,14 @@
     "first_seen": "2026-11-13"
   },
   {
+    "id": "ar:compota-de-peras-con-licor",
+    "title": "Compota de peras con licor \n                         Postres",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/compota-de-peras-con-licor",
+    "first_seen": "2026-12-08"
+  },
+  {
     "id": "ar:crema-de-alcachofas",
     "title": "Crema de alcachofas \n                         Sopas / Cremas",
     "country": "AR",
@@ -1302,6 +1310,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pie-de-limon",
     "first_seen": "2026-11-28"
+  },
+  {
+    "id": "ar:pie-de-limon-sin-gluten-ni-lactosa",
+    "title": "Pie de limón sin gluten ni lactosa \n                         Postres",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pie-de-limon-sin-gluten-ni-lactosa",
+    "first_seen": "2026-12-08"
   },
   {
     "id": "ar:pimentones-rellenos-de-quinoa-tricolor",
