@@ -240,12 +240,28 @@
     "first_seen": "2026-11-16"
   },
   {
+    "id": "ar:cheesecake-de-arandanos",
+    "title": "Cheesecake de arándanos \n                         Postres",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/cheesecake-de-arandanos",
+    "first_seen": "2026-12-08"
+  },
+  {
     "id": "ar:cheesecake-de-chocolate-y-coco",
     "title": "Cheesecake de chocolate y coco \n                         Postres",
     "country": "AR",
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/cheesecake-de-chocolate-y-coco",
     "first_seen": "2026-12-01"
+  },
+  {
+    "id": "ar:cheesecake-estilo-new-york",
+    "title": "Cheesecake estilo New York \n                         Postres",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/cheesecake-estilo-new-york",
+    "first_seen": "2026-12-08"
   },
   {
     "id": "ar:chimichurri",
@@ -270,6 +286,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/clafouti-de-arandanos",
     "first_seen": "2026-12-05"
+  },
+  {
+    "id": "ar:clafouti-de-peras-y-almendras",
+    "title": "Clafouti de peras y almendras  \n                         Postres",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/clafouti-de-peras-y-almendras",
+    "first_seen": "2026-12-08"
   },
   {
     "id": "ar:cocadas-saludables",
@@ -534,6 +558,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/falafel-de-garbanzos",
     "first_seen": "2026-12-04"
+  },
+  {
+    "id": "ar:falafel-de-lentejas",
+    "title": "Falafel de lentejas \n                         Platos de Fondo, Nutrirecetas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/falafel-de-lentejas",
+    "first_seen": "2026-12-08"
   },
   {
     "id": "ar:fetuccini-a-la-crema",
@@ -1054,6 +1086,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/mousse-de-maracuya",
     "first_seen": "2026-11-28"
+  },
+  {
+    "id": "ar:mousse-de-pina",
+    "title": "Mousse de piña \n                         Postres",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/mousse-de-pina",
+    "first_seen": "2026-12-08"
   },
   {
     "id": "ar:muffins-de-arandanos",
@@ -1694,6 +1734,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/sopaipillas-con-chancaca",
     "first_seen": "2026-11-29"
+  },
+  {
+    "id": "ar:sorbete-de-fruta-natural",
+    "title": "Sorbete de fruta natural \n                         Postres",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/sorbete-de-fruta-natural",
+    "first_seen": "2026-12-08"
   },
   {
     "id": "ar:sorbete-de-limon",
