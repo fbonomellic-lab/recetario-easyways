@@ -3963,6 +3963,45 @@
     "enriched_on": "2026-11-10"
   },
   {
+    "id": "cl:galletas-red-velvet-3",
+    "title": "Galletas red velvet",
+    "country": "CL",
+    "source_url": "https://easyways.cl/blogs/recetas/galletas-red-velvet-3",
+    "machine": null,
+    "original_ingredients": [
+      "120 g Mantequilla a temperatura ambiente",
+      "65 g Azúcar",
+      "110 g Azúcar morena",
+      "1 Huevo tamaño L",
+      "185 g Harina de trigo sin polvos",
+      "10 ml Vainilla",
+      "15 g Maicena",
+      "20 g Cacao en polvo",
+      "¾ cucharadita Bicarbonato de sodio",
+      "1 pizca Sal",
+      "Colorante rojo en gel (cantidad necesaria para colorear)",
+      "150 g Chips de chocolate blanco"
+    ],
+    "ingredients_display": [
+      "120 g Mantequilla a temperatura ambiente",
+      "65 g Azúcar",
+      "110 g Azúcar morena",
+      "1 Huevo tamaño L",
+      "185 g Harina de trigo sin polvos",
+      "10 ml Vainilla",
+      "15 g Maicena",
+      "20 g Cacao en polvo",
+      "¾ cucharadita Bicarbonato de sodio",
+      "1 pizca Sal",
+      "Colorante rojo en gel (cantidad necesaria para colorear)",
+      "150 g Chips de chocolate blanco"
+    ],
+    "extraction_method": "jsonld",
+    "ingredient_filter_ready": false,
+    "first_seen": "2026-12-10",
+    "enriched_on": "2026-12-10"
+  },
+  {
     "id": "cl:galletas-sin-gluten-1",
     "title": "Galletas sin gluten",
     "country": "CL",

@@ -1072,6 +1072,14 @@
     "first_seen": "2026-11-18"
   },
   {
+    "id": "ar:mote-a-la-crema",
+    "title": "Mote a la crema \n                         Platos de Fondo, Platos de Fondo, Vegetarianos",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/mote-a-la-crema",
+    "first_seen": "2026-12-10"
+  },
+  {
     "id": "ar:mousse-de-chocolate-vegano",
     "title": "Mousse de Chocolate vegano \n                         Postres",
     "country": "AR",
@@ -1424,6 +1432,14 @@
     "first_seen": "2026-11-27"
   },
   {
+    "id": "ar:pollo-thai",
+    "title": "Pollo Thai \n                         Platos de Fondo",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pollo-thai",
+    "first_seen": "2026-12-10"
+  },
+  {
     "id": "ar:porotos-con-mazamorra",
     "title": "Porotos con mazamorra \n                         Platos de Fondo",
     "country": "AR",
@@ -1680,6 +1696,14 @@
     "first_seen": "2026-12-05"
   },
   {
+    "id": "ar:salsa-de-frutillas",
+    "title": "Salsa de frutillas \n                         Postres, Sólo un Paso",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/salsa-de-frutillas",
+    "first_seen": "2026-12-10"
+  },
+  {
     "id": "ar:salsa-de-marshmallows",
     "title": "Salsa de marshmallows \n                         Postres",
     "country": "AR",
@@ -1830,6 +1854,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/tarta-de-manzana",
     "first_seen": "2026-11-29"
+  },
+  {
+    "id": "ar:tarta-de-manzana-con-praline",
+    "title": "Tarta de manzana con praliné \n                         Postres, Nuevas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/tarta-de-manzana-con-praline",
+    "first_seen": "2026-12-10"
   },
   {
     "id": "ar:tarta-de-manzanas-con-manjar",
@@ -3006,6 +3038,14 @@
     "machine": null,
     "source_url": "https://easyways.cl/blogs/recetas/galletas-de-navidad-3",
     "first_seen": "2026-10-23"
+  },
+  {
+    "id": "cl:galletas-red-velvet-3",
+    "title": "Galletas red velvet",
+    "country": "CL",
+    "machine": null,
+    "source_url": "https://easyways.cl/blogs/recetas/galletas-red-velvet-3",
+    "first_seen": "2026-12-10"
   },
   {
     "id": "cl:galletas-sin-gluten-1",
