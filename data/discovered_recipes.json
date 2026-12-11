@@ -96,6 +96,14 @@
     "first_seen": "2026-11-10"
   },
   {
+    "id": "ar:barritas-de-coliflor-gratinadas",
+    "title": "Barritas de coliflor gratinadas \n                         Entradas / Salsas / Aperitivos, Nutrirecetas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/barritas-de-coliflor-gratinadas",
+    "first_seen": "2026-12-11"
+  },
+  {
     "id": "ar:barrras-de-cereal-raw",
     "title": "Barras de cereal raw \n                         Nuevas, Nutrirecetas, Masas / Queques / Panes",
     "country": "AR",
@@ -776,6 +784,14 @@
     "first_seen": "2026-10-31"
   },
   {
+    "id": "ar:gyozas-20",
+    "title": "Gyozas 2.0 \n                         Platos de Fondo",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/gyozas-20",
+    "first_seen": "2026-12-11"
+  },
+  {
     "id": "ar:gyozas-empanaditas-japonesas",
     "title": "Gyozas, empanaditas japonesas \n                         Entradas / Salsas / Aperitivos",
     "country": "AR",
@@ -1102,6 +1118,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/mousse-de-pina",
     "first_seen": "2026-12-08"
+  },
+  {
+    "id": "ar:mousse-tenebroso-de-chocolate",
+    "title": "Mousse tenebroso de chocolate \n                         Sólo un Paso, Platos para Niños, Postres, Nutrirecetas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/mousse-tenebroso-de-chocolate",
+    "first_seen": "2026-12-11"
   },
   {
     "id": "ar:muffins-de-arandanos",
@@ -1998,6 +2022,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/tortitas-o-pancakes",
     "first_seen": "2026-12-02"
+  },
+  {
+    "id": "ar:triffle-de-berries",
+    "title": "Triffle de berries \n                         Postres, Navidad",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/triffle-de-berries",
+    "first_seen": "2026-12-11"
   },
   {
     "id": "ar:triffle-de-pina",
