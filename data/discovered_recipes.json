@@ -224,6 +224,14 @@
     "first_seen": "2026-11-05"
   },
   {
+    "id": "ar:chardonnay-sour",
+    "title": "Chardonnay sour \n                         Jugos / Bebidas / Tragos, Nuevas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/chardonnay-sour",
+    "first_seen": "2026-12-12"
+  },
+  {
     "id": "ar:charquican",
     "title": "Charquicán \n                         Platos de Fondo, Comida chilena",
     "country": "AR",
@@ -998,6 +1006,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/madeleines-de-naranja-y-coco",
     "first_seen": "2026-11-20"
+  },
+  {
+    "id": "ar:magdalenas-de-chocolate-y-nueces",
+    "title": "Magdalenas de chocolate y nueces \n                         Masas / Queques / Panes",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/magdalenas-de-chocolate-y-nueces",
+    "first_seen": "2026-12-12"
   },
   {
     "id": "ar:manjarate",
@@ -2014,6 +2030,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/torta-panqueque-naranja",
     "first_seen": "2026-11-27"
+  },
+  {
+    "id": "ar:tortillas-para-tacos",
+    "title": "Tortillas para tacos \n                         Vegetarianos, Nutrirecetas, Masas / Queques / Panes",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/tortillas-para-tacos",
+    "first_seen": "2026-12-12"
   },
   {
     "id": "ar:tortitas-o-pancakes",
