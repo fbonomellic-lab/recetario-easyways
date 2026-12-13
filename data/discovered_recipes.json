@@ -112,6 +112,14 @@
     "first_seen": "2026-11-08"
   },
   {
+    "id": "ar:basque-cheesecake-de-arandanos-y-almendras",
+    "title": "Basque cheesecake de arándanos y almendras \n                         Postres",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/basque-cheesecake-de-arandanos-y-almendras",
+    "first_seen": "2026-12-13"
+  },
+  {
     "id": "ar:bavarois-de-naranja",
     "title": "Bavarois de naranja \n                         Postres",
     "country": "AR",
@@ -222,6 +230,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/carne-primavera",
     "first_seen": "2026-11-05"
+  },
+  {
+    "id": "ar:chai-latte",
+    "title": "Chai latte \n                         Jugos / Bebidas / Tragos",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/chai-latte",
+    "first_seen": "2026-12-13"
   },
   {
     "id": "ar:chardonnay-sour",
@@ -678,6 +694,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/galletas-con-chips-de-chocolate",
     "first_seen": "2026-11-27"
+  },
+  {
+    "id": "ar:galletas-de-almendra-y-coco",
+    "title": "Galletas de almendra y coco \n                         Masas / Queques / Panes, Nuevas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/galletas-de-almendra-y-coco",
+    "first_seen": "2026-12-13"
   },
   {
     "id": "ar:galletas-de-almendras-y-canela",
