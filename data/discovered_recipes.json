@@ -80,6 +80,14 @@
     "first_seen": "2026-10-26"
   },
   {
+    "id": "ar:baileys-casero",
+    "title": "Baileys casero \n                         Jugos / Bebidas / Tragos, Navidad",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/baileys-casero",
+    "first_seen": "2026-12-14"
+  },
+  {
     "id": "ar:barra-granola-saludable",
     "title": "Barra granola saludable \n                         Nutrirecetas, Nuevas",
     "country": "AR",
@@ -310,6 +318,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/chocolate-caliente-vegano-sin-azucar",
     "first_seen": "2026-12-06"
+  },
+  {
+    "id": "ar:chupe-de-pavo",
+    "title": "Chupe de pavo \n                         Platos de Fondo, Nutrirecetas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/chupe-de-pavo",
+    "first_seen": "2026-12-14"
   },
   {
     "id": "ar:clafouti-de-arandanos",
@@ -654,6 +670,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/frapuccino",
     "first_seen": "2026-11-14"
+  },
+  {
+    "id": "ar:frose-o-granizado-de-rose",
+    "title": "Frosé o granizado de Rosé \n                         Jugos / Bebidas / Tragos",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/frose-o-granizado-de-rose",
+    "first_seen": "2026-12-14"
   },
   {
     "id": "ar:frosting-de-mantequilla",
