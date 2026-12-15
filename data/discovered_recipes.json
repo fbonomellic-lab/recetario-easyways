@@ -1064,6 +1064,14 @@
     "first_seen": "2026-12-12"
   },
   {
+    "id": "ar:manjar-de-leche-de-coco",
+    "title": "Manjar de leche de coco \n                         Mermeladas / Dulces, Nuevas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/manjar-de-leche-de-coco",
+    "first_seen": "2026-12-15"
+  },
+  {
     "id": "ar:manjarate",
     "title": "Manjarate \n                         Postres, Nuevas",
     "country": "AR",
@@ -1238,6 +1246,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/omelettes-al-vapor",
     "first_seen": "2026-10-29"
+  },
+  {
+    "id": "ar:palitos-de-queso",
+    "title": "Palitos de queso \n                         Entradas / Salsas / Aperitivos",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/palitos-de-queso",
+    "first_seen": "2026-12-15"
   },
   {
     "id": "ar:pan-ahuecado-con-queso-y-hierbas",
@@ -2024,6 +2040,14 @@
     "first_seen": "2026-11-26"
   },
   {
+    "id": "ar:tofu-casero",
+    "title": "Tofu casero \n                         Platos de Fondo, Nutrirecetas, Nutrirecetas, Platos de Fondo, Vegetarianos",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/tofu-casero",
+    "first_seen": "2026-12-15"
+  },
+  {
     "id": "ar:tomatican",
     "title": "Tomaticán \n                         Platos de Fondo, Comida chilena",
     "country": "AR",
@@ -2126,6 +2150,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/vinagreta-de-aceto-con-vino",
     "first_seen": "2026-10-30"
+  },
+  {
+    "id": "ar:yogur-natural",
+    "title": "Yogur natural \n                         Entradas / Salsas / Aperitivos",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/yogur-natural",
+    "first_seen": "2026-12-15"
   },
   {
     "id": "cl:aderezo-de-mango-y-cilantro-para-ensaladas",
