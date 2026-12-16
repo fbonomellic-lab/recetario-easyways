@@ -104,6 +104,14 @@
     "first_seen": "2026-11-10"
   },
   {
+    "id": "ar:barritas-de-cereal-sin-gluten",
+    "title": "Barritas de cereal sin gluten \n                         Mermeladas / Dulces, Para Celíacos, Nutrirecetas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/barritas-de-cereal-sin-gluten",
+    "first_seen": "2026-12-16"
+  },
+  {
     "id": "ar:barritas-de-coliflor-gratinadas",
     "title": "Barritas de coliflor gratinadas \n                         Entradas / Salsas / Aperitivos, Nutrirecetas",
     "country": "AR",
@@ -1152,6 +1160,14 @@
     "first_seen": "2026-12-16"
   },
   {
+    "id": "ar:mazapan-de-nuez",
+    "title": "Mazapán de nuez \n                         Mermeladas / Dulces, Navidad",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/mazapan-de-nuez",
+    "first_seen": "2026-12-16"
+  },
+  {
     "id": "ar:medias-lunas-de-almendras",
     "title": "Medias lunas de almendras \n                         Masas / Queques / Panes, Nuevas",
     "country": "AR",
@@ -1470,6 +1486,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pebre",
     "first_seen": "2026-11-29"
+  },
+  {
+    "id": "ar:pechugas-de-pollo-a-la-crema",
+    "title": "Pechugas de pollo a la crema \n                         Platos de Fondo, Nuevas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pechugas-de-pollo-a-la-crema",
+    "first_seen": "2026-12-16"
   },
   {
     "id": "ar:peras-al-vino-tinto-sin-azucar",
@@ -2190,6 +2214,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/vinagreta-de-aceto-con-vino",
     "first_seen": "2026-10-30"
+  },
+  {
+    "id": "ar:waffles",
+    "title": "Waffles \n                         Masas / Queques / Panes",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/waffles",
+    "first_seen": "2026-12-16"
   },
   {
     "id": "ar:yogur-natural",
