@@ -968,12 +968,28 @@
     "first_seen": "2026-10-28"
   },
   {
+    "id": "ar:huevos-cocidos",
+    "title": "Huevos cocidos \n                         Entradas / Salsas / Aperitivos, Sólo un Paso",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/huevos-cocidos",
+    "first_seen": "2026-12-16"
+  },
+  {
     "id": "ar:huevos-de-pacua-rellenos-con-trufa-de-datiles",
     "title": "Huevos de pascua rellenos con trufa de dátiles \n                         Nutrirecetas, Mermeladas / Dulces, Nuevas",
     "country": "AR",
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/huevos-de-pacua-rellenos-con-trufa-de-datiles",
     "first_seen": "2026-11-26"
+  },
+  {
+    "id": "ar:hummus",
+    "title": "Hummus \n                         Entradas / Salsas / Aperitivos",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/hummus",
+    "first_seen": "2026-12-16"
   },
   {
     "id": "ar:leche-asada",
@@ -1128,6 +1144,14 @@
     "first_seen": "2026-12-06"
   },
   {
+    "id": "ar:mazapan-banado",
+    "title": "Mazapán bañado \n                         Nutrirecetas, Mermeladas / Dulces, Navidad",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/mazapan-banado",
+    "first_seen": "2026-12-16"
+  },
+  {
     "id": "ar:medias-lunas-de-almendras",
     "title": "Medias lunas de almendras \n                         Masas / Queques / Panes, Nuevas",
     "country": "AR",
@@ -1262,6 +1286,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pan-ahuecado-con-queso-y-hierbas",
     "first_seen": "2026-10-29"
+  },
+  {
+    "id": "ar:pan-amasado-libre-de-gluten",
+    "title": "Pan amasado libre de gluten \n                         Masas / Queques / Panes, Para Celíacos, Nuevas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pan-amasado-libre-de-gluten",
+    "first_seen": "2026-12-16"
   },
   {
     "id": "ar:pan-arabe",
@@ -1766,6 +1798,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/rollo-de-queso-crema-y-pesto",
     "first_seen": "2026-12-01"
+  },
+  {
+    "id": "ar:rosca-navidena",
+    "title": "Rosca navideña \n                         Masas / Queques / Panes, Nutrirecetas, Navidad",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/rosca-navidena",
+    "first_seen": "2026-12-16"
   },
   {
     "id": "ar:salsa-alfredo-de-coliflor",
