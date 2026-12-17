@@ -304,6 +304,14 @@
     "first_seen": "2026-12-01"
   },
   {
+    "id": "ar:cheesecake-de-miel",
+    "title": "Cheesecake de miel \n                         Postres, Nuevas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/cheesecake-de-miel",
+    "first_seen": "2026-12-17"
+  },
+  {
     "id": "ar:cheesecake-estilo-new-york",
     "title": "Cheesecake estilo New York \n                         Postres",
     "country": "AR",
@@ -358,6 +366,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/cocadas-saludables",
     "first_seen": "2026-11-13"
+  },
+  {
+    "id": "ar:cola-de-mono",
+    "title": "Cola de mono \n                         Jugos / Bebidas / Tragos, Navidad",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/cola-de-mono",
+    "first_seen": "2026-12-17"
   },
   {
     "id": "ar:compota-de-peras-con-licor",
@@ -1144,6 +1160,14 @@
     "first_seen": "2026-10-29"
   },
   {
+    "id": "ar:masa-madre",
+    "title": "Masa madre \n                         Masas / Queques / Panes, Nutrirecetas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/masa-madre",
+    "first_seen": "2026-12-17"
+  },
+  {
     "id": "ar:masa-saludable-para-recetas-saladas",
     "title": "Masa saludable para recetas saladas \n                         Masas / Queques / Panes, Nutrirecetas",
     "country": "AR",
@@ -1406,6 +1430,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pannacotta-de-chirimoyas",
     "first_seen": "2026-11-02"
+  },
+  {
+    "id": "ar:panqueques-de-espinaca-rellenos-con-pollo",
+    "title": "Panqueques de espinaca rellenos con pollo \n                         Platos de Fondo",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/panqueques-de-espinaca-rellenos-con-pollo",
+    "first_seen": "2026-12-17"
   },
   {
     "id": "ar:panqueques-veganos-de-garbanzo",
