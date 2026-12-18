@@ -664,6 +664,14 @@
     "first_seen": "2026-10-29"
   },
   {
+    "id": "ar:flan-de-coco",
+    "title": "Flan de coco \n                         Postres, Navidad",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/flan-de-coco",
+    "first_seen": "2026-12-18"
+  },
+  {
     "id": "ar:flan-de-manjar",
     "title": "Flan de manjar  \n                         Postres",
     "country": "AR",
@@ -1016,6 +1024,14 @@
     "first_seen": "2026-12-16"
   },
   {
+    "id": "ar:jugo-naranja-platano-zanahoria",
+    "title": "Jugo naranja - plátano - zanahoria \n                         Jugos / Bebidas / Tragos",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/jugo-naranja-platano-zanahoria",
+    "first_seen": "2026-12-18"
+  },
+  {
     "id": "ar:leche-asada",
     "title": "Leche asada \n                         Postres, Comida chilena",
     "country": "AR",
@@ -1168,6 +1184,14 @@
     "first_seen": "2026-12-17"
   },
   {
+    "id": "ar:masa-para-empanadas-de-horno",
+    "title": "Masa para empanadas de horno \n                         Masas / Queques / Panes, Comida chilena",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/masa-para-empanadas-de-horno",
+    "first_seen": "2026-12-18"
+  },
+  {
     "id": "ar:masa-saludable-para-recetas-saladas",
     "title": "Masa saludable para recetas saladas \n                         Masas / Queques / Panes, Nutrirecetas",
     "country": "AR",
@@ -1198,6 +1222,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/medias-lunas-de-almendras",
     "first_seen": "2026-11-12"
+  },
+  {
+    "id": "ar:mermelada-de-tocino-y-cafe",
+    "title": "Mermelada de tocino y café \n                         Mermeladas / Dulces",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/mermelada-de-tocino-y-cafe",
+    "first_seen": "2026-12-18"
   },
   {
     "id": "ar:milkshake-de-oreo",
@@ -1646,6 +1678,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/porotos-granados",
     "first_seen": "2026-10-23"
+  },
+  {
+    "id": "ar:postre-de-los-dioses",
+    "title": "Postre de los dioses \n                         Postres",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/postre-de-los-dioses",
+    "first_seen": "2026-12-18"
   },
   {
     "id": "ar:postre-helado-de-limon-o-helado-de-invierno",
