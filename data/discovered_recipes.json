@@ -680,6 +680,14 @@
     "first_seen": "2026-12-18"
   },
   {
+    "id": "ar:flan-de-leche-condensada",
+    "title": "Flan de leche condensada \n                         Postres",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/flan-de-leche-condensada",
+    "first_seen": "2026-12-20"
+  },
+  {
     "id": "ar:flan-de-manjar",
     "title": "Flan de manjar  \n                         Postres",
     "country": "AR",
@@ -976,6 +984,14 @@
     "first_seen": "2026-10-29"
   },
   {
+    "id": "ar:helados",
+    "title": "Helados \n                         Postres",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/helados",
+    "first_seen": "2026-12-20"
+  },
+  {
     "id": "ar:huevitos-de-pascua-rellenos",
     "title": "Huevitos de pascua rellenos \n                         Platos para Niños, Postres, Nutrirecetas",
     "country": "AR",
@@ -1094,6 +1110,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/litmus-sour-berries",
     "first_seen": "2026-12-05"
+  },
+  {
+    "id": "ar:locrofalso",
+    "title": "Locrofalso \n                         Platos de Fondo",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/locrofalso",
+    "first_seen": "2026-12-20"
   },
   {
     "id": "ar:macarons",
@@ -2176,6 +2200,14 @@
     "first_seen": "2026-11-20"
   },
   {
+    "id": "ar:tarte-tatin-de-frambuesas",
+    "title": "Tarte Tatin de Frambuesas \n                         Nuevas, Postres",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/tarte-tatin-de-frambuesas",
+    "first_seen": "2026-12-20"
+  },
+  {
     "id": "ar:tarte-tatin-de-membrillos-al-vino-tinto",
     "title": "Tarte tatin de membrillos al vino tinto  \n                         Postres",
     "country": "AR",
@@ -2222,6 +2254,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/torta-caluga",
     "first_seen": "2026-10-29"
+  },
+  {
+    "id": "ar:torta-crocante-de-nuez",
+    "title": "Torta crocante de nuez \n                         Postres, Nuevas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/torta-crocante-de-nuez",
+    "first_seen": "2026-12-20"
   },
   {
     "id": "ar:torta-de-chocolate-rellena-con-helado",
