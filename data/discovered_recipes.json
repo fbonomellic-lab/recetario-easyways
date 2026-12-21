@@ -376,6 +376,14 @@
     "first_seen": "2026-12-17"
   },
   {
+    "id": "ar:compota-de-manzanas",
+    "title": "Compota de manzanas \n                         Platos para Niños, Sólo un Paso",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/compota-de-manzanas",
+    "first_seen": "2026-12-21"
+  },
+  {
     "id": "ar:compota-de-peras-con-licor",
     "title": "Compota de peras con licor \n                         Postres",
     "country": "AR",
@@ -1104,6 +1112,14 @@
     "first_seen": "2026-10-31"
   },
   {
+    "id": "ar:limonada",
+    "title": "Limonada \n                         Jugos / Bebidas / Tragos, Sólo un Paso",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/limonada",
+    "first_seen": "2026-12-21"
+  },
+  {
     "id": "ar:litmus-sour-berries",
     "title": "Litmus sour berries \n                         Jugos / Bebidas / Tragos",
     "country": "AR",
@@ -1254,6 +1270,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/medias-lunas-de-almendras",
     "first_seen": "2026-11-12"
+  },
+  {
+    "id": "ar:mermelada-de-pera-y-jengibre",
+    "title": "Mermelada de pera y jengibre \n                         Nutrirecetas, Mermeladas / Dulces, Nuevas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/mermelada-de-pera-y-jengibre",
+    "first_seen": "2026-12-21"
   },
   {
     "id": "ar:mermelada-de-tocino-y-cafe",
@@ -1534,6 +1558,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pascualina",
     "first_seen": "2026-12-02"
+  },
+  {
+    "id": "ar:pastas-a-la-carbonara",
+    "title": "Pastas a la carbonara \n                         Platos de Fondo",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pastas-a-la-carbonara",
+    "first_seen": "2026-12-21"
   },
   {
     "id": "ar:pastelera",
