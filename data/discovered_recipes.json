@@ -512,6 +512,14 @@
     "first_seen": "2026-11-10"
   },
   {
+    "id": "ar:cupcakes-de-cookies-and-cream",
+    "title": "Cupcakes de cookies and cream \n                         Masas / Queques / Panes, Postres",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/cupcakes-de-cookies-and-cream",
+    "first_seen": "2026-12-22"
+  },
+  {
     "id": "ar:cupcakes-decorados-de-conejo",
     "title": "Cupcakes decorados de conejo \n                         Postres",
     "country": "AR",
@@ -550,6 +558,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/desmenuzar-pollo",
     "first_seen": "2026-10-29"
+  },
+  {
+    "id": "ar:dip-de-queso-vegano",
+    "title": "Dip de queso vegano \n                         Entradas / Salsas / Aperitivos, Nutrirecetas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/dip-de-queso-vegano",
+    "first_seen": "2026-12-22"
   },
   {
     "id": "ar:dip-de-semillas-de-girasol-y-cilantro",
@@ -894,6 +910,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/grissinis",
     "first_seen": "2026-10-31"
+  },
+  {
+    "id": "ar:guacamole",
+    "title": "Guacamole \n                         Entradas / Salsas / Aperitivos",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/guacamole",
+    "first_seen": "2026-12-22"
   },
   {
     "id": "ar:gyozas-20",
@@ -1590,6 +1614,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pate-de-zanahoria",
     "first_seen": "2026-10-29"
+  },
+  {
+    "id": "ar:pavlova-con-frutas",
+    "title": "Pavlova con frutas \n                         Postres",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pavlova-con-frutas",
+    "first_seen": "2026-12-22"
   },
   {
     "id": "ar:pavo-con-tocino-al-vapor",
