@@ -8,6 +8,14 @@
     "first_seen": "2026-11-11"
   },
   {
+    "id": "ar:albondigas-de-carne-con-salsa-de-mostaza",
+    "title": "Albóndigas de carne con salsa de mostaza \n                         Platos de Fondo",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/albondigas-de-carne-con-salsa-de-mostaza",
+    "first_seen": "2026-12-23"
+  },
+  {
     "id": "ar:alfajores-de-avena",
     "title": "Alfajores de avena \n                         Nuevas, Nutrirecetas, Masas / Queques / Panes, Comida chilena",
     "country": "AR",
@@ -176,6 +184,14 @@
     "first_seen": "2026-12-04"
   },
   {
+    "id": "ar:brownies-saludables",
+    "title": "Brownies saludables \n                         Masas / Queques / Panes, Nutrirecetas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/brownies-saludables",
+    "first_seen": "2026-12-23"
+  },
+  {
     "id": "ar:budin-de-atun",
     "title": "Budín de atún \n                         Platos de Fondo",
     "country": "AR",
@@ -302,6 +318,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/cheesecake-de-chocolate-y-coco",
     "first_seen": "2026-12-01"
+  },
+  {
+    "id": "ar:cheesecake-de-ferrero-rocher",
+    "title": "Cheesecake de Ferrero Rocher \n                         Postres",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/cheesecake-de-ferrero-rocher",
+    "first_seen": "2026-12-23"
   },
   {
     "id": "ar:cheesecake-de-miel",
@@ -1520,6 +1544,14 @@
     "first_seen": "2026-11-17"
   },
   {
+    "id": "ar:pan-integral-rapido",
+    "title": "Pan integral rápido \n                         Masas / Queques / Panes",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pan-integral-rapido",
+    "first_seen": "2026-12-23"
+  },
+  {
     "id": "ar:pan-lavash",
     "title": "Pan Lavash \n                         Masas / Queques / Panes",
     "country": "AR",
@@ -2414,6 +2446,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/vinagreta-de-aceto-con-vino",
     "first_seen": "2026-10-30"
+  },
+  {
+    "id": "ar:volcan-de-manjar",
+    "title": "Volcán de manjar \n                         Postres",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/volcan-de-manjar",
+    "first_seen": "2026-12-23"
   },
   {
     "id": "ar:waffles",
