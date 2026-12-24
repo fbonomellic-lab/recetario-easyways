@@ -240,6 +240,14 @@
     "first_seen": "2026-11-25"
   },
   {
+    "id": "ar:caldo-de-verduras",
+    "title": "Caldo de verduras \n                         Entradas / Salsas / Aperitivos",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/caldo-de-verduras",
+    "first_seen": "2026-12-24"
+  },
+  {
     "id": "ar:calzones-rotos",
     "title": "Calzones rotos \n                         Masas / Queques / Panes, Comida chilena",
     "country": "AR",
@@ -1704,6 +1712,14 @@
     "first_seen": "2026-12-03"
   },
   {
+    "id": "ar:pie-de-butterscotch",
+    "title": "Pie de butterscotch \n                         Postres",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pie-de-butterscotch",
+    "first_seen": "2026-12-24"
+  },
+  {
     "id": "ar:pie-de-limon",
     "title": "Pie de limón \n                         Postres",
     "country": "AR",
@@ -1734,6 +1750,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pino",
     "first_seen": "2026-12-03"
+  },
+  {
+    "id": "ar:pisco-sour",
+    "title": "Pisco sour \n                         Navidad, Sólo un Paso, Jugos / Bebidas / Tragos, Comida chilena",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pisco-sour",
+    "first_seen": "2026-12-24"
   },
   {
     "id": "ar:pisco-sour-con-limon-de-pica",
@@ -1816,6 +1840,14 @@
     "first_seen": "2026-10-23"
   },
   {
+    "id": "ar:porridge-de-avena",
+    "title": "Porridge de avena  \n                         Postres, Nutrirecetas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/porridge-de-avena",
+    "first_seen": "2026-12-24"
+  },
+  {
     "id": "ar:postre-de-los-dioses",
     "title": "Postre de los dioses \n                         Postres",
     "country": "AR",
@@ -1870,6 +1902,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pure-de-papas-casero",
     "first_seen": "2026-10-29"
+  },
+  {
+    "id": "ar:pure-picante",
+    "title": "Puré picante \n                         Platos de Fondo",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pure-picante",
+    "first_seen": "2026-12-24"
   },
   {
     "id": "ar:queque-de-arandanos",
