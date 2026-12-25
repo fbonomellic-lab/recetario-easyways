@@ -1416,12 +1416,28 @@
     "first_seen": "2026-10-26"
   },
   {
+    "id": "ar:muffins-de-espinaca",
+    "title": "Muffins de espinaca \n                         Masas / Queques / Panes",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/muffins-de-espinaca",
+    "first_seen": "2026-12-25"
+  },
+  {
     "id": "ar:muffins-de-limon",
     "title": "Muffins de limón \n                         Masas / Queques / Panes",
     "country": "AR",
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/muffins-de-limon",
     "first_seen": "2026-11-17"
+  },
+  {
+    "id": "ar:muffins-de-pulpa-de-frutas",
+    "title": "Muffins de pulpa de frutas \n                         Masas / Queques / Panes, Nutrirecetas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/muffins-de-pulpa-de-frutas",
+    "first_seen": "2026-12-25"
   },
   {
     "id": "ar:noquis-de-ricota",
@@ -1566,6 +1582,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pan-lavash",
     "first_seen": "2026-10-29"
+  },
+  {
+    "id": "ar:pancakes-de-avena-y-platano",
+    "title": "Pancakes de avena y plátano \n                         Masas / Queques / Panes, Postres, Nutrirecetas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pancakes-de-avena-y-platano",
+    "first_seen": "2026-12-25"
   },
   {
     "id": "ar:pancitos-rapidos-deliciosos",
