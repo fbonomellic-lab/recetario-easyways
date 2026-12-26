@@ -1312,6 +1312,14 @@
     "first_seen": "2026-12-16"
   },
   {
+    "id": "ar:mazapan-de-almendras",
+    "title": "Mazapán de almendras \n                         Mermeladas / Dulces",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/mazapan-de-almendras",
+    "first_seen": "2026-12-26"
+  },
+  {
     "id": "ar:mazapan-de-nuez",
     "title": "Mazapán de nuez \n                         Mermeladas / Dulces, Navidad",
     "country": "AR",
@@ -1952,6 +1960,14 @@
     "first_seen": "2026-11-04"
   },
   {
+    "id": "ar:queque-de-berries",
+    "title": "Queque de berries \n                         Masas / Queques / Panes",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/queque-de-berries",
+    "first_seen": "2026-12-26"
+  },
+  {
     "id": "ar:queque-de-coco",
     "title": "Queque de coco \n                         Masas / Queques / Panes, Nuevas",
     "country": "AR",
@@ -2198,6 +2214,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/semola-con-salsa-de-vino-tinto",
     "first_seen": "2026-11-17"
+  },
+  {
+    "id": "ar:sofrito-para-congelar",
+    "title": "Sofrito para congelar",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/sofrito-para-congelar",
+    "first_seen": "2026-12-26"
   },
   {
     "id": "ar:sopaipillas-con-chancaca",
