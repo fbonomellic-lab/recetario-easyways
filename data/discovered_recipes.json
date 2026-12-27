@@ -136,6 +136,14 @@
     "first_seen": "2026-11-08"
   },
   {
+    "id": "ar:base-para-ceviche",
+    "title": "Base para ceviche \n                         Entradas / Salsas / Aperitivos",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/base-para-ceviche",
+    "first_seen": "2026-12-27"
+  },
+  {
     "id": "ar:basque-cheesecake-de-arandanos-y-almendras",
     "title": "Basque cheesecake de arándanos y almendras \n                         Postres",
     "country": "AR",
@@ -1160,6 +1168,14 @@
     "first_seen": "2026-10-24"
   },
   {
+    "id": "ar:lentejas",
+    "title": "Lentejas \n                         Platos de Fondo, Comida chilena",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/lentejas",
+    "first_seen": "2026-12-27"
+  },
+  {
     "id": "ar:leudar-masa",
     "title": "Leudar masa \n                         Masas / Queques / Panes",
     "country": "AR",
@@ -1558,6 +1574,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pan-de-pascua-gluten-free",
     "first_seen": "2026-11-25"
+  },
+  {
+    "id": "ar:pan-de-queso",
+    "title": "Pan de queso (Pan de Queijo) \n                         Masas / Queques / Panes",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pan-de-queso",
+    "first_seen": "2026-12-27"
   },
   {
     "id": "ar:pan-dulce",
@@ -2128,6 +2152,14 @@
     "first_seen": "2026-12-16"
   },
   {
+    "id": "ar:salmon-al-vapor",
+    "title": "Salmón al vapor \n                         Platos de Fondo",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/salmon-al-vapor",
+    "first_seen": "2026-12-27"
+  },
+  {
     "id": "ar:salsa-alfredo-de-coliflor",
     "title": "Salsa Alfredo de coliflor \n                         Entradas / Salsas / Aperitivos, Nutrirecetas",
     "country": "AR",
@@ -2526,6 +2558,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/twix-saludable",
     "first_seen": "2026-10-29"
+  },
+  {
+    "id": "ar:vinagreta",
+    "title": "Vinagreta \n                         Entradas / Salsas / Aperitivos, Sólo un Paso",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/vinagreta",
+    "first_seen": "2026-12-27"
   },
   {
     "id": "ar:vinagreta-de-aceto-con-vino",
