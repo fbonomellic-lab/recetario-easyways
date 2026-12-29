@@ -1408,6 +1408,14 @@
     "first_seen": "2026-11-07"
   },
   {
+    "id": "ar:mousse-de-frutilla",
+    "title": "Mousse de frutilla \n                         Postres",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/mousse-de-frutilla",
+    "first_seen": "2026-12-29"
+  },
+  {
     "id": "ar:mousse-de-maracuya",
     "title": "Mousse de maracuyá \n                         Postres",
     "country": "AR",
@@ -1830,6 +1838,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/poke-liviano",
     "first_seen": "2026-11-10"
+  },
+  {
+    "id": "ar:pollo-a-la-cerveza-negra",
+    "title": "Pollo a la cerveza negra \n                         Platos de Fondo",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/pollo-a-la-cerveza-negra",
+    "first_seen": "2026-12-29"
   },
   {
     "id": "ar:pollo-mediterraneo",
