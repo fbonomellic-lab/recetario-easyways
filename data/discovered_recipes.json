@@ -400,6 +400,14 @@
     "first_seen": "2026-12-08"
   },
   {
+    "id": "ar:cocadas-de-kiwi",
+    "title": "Cocadas de kiwi \n                         Mermeladas / Dulces, Nutrirecetas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/cocadas-de-kiwi",
+    "first_seen": "2026-12-30"
+  },
+  {
     "id": "ar:cocadas-saludables",
     "title": "Cocadas saludables \n                         Masas / Queques / Panes, Mermeladas / Dulces, Nutrirecetas, Nuevas",
     "country": "AR",
@@ -494,6 +502,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/crema-de-remolachas-con-manzana",
     "first_seen": "2026-11-19"
+  },
+  {
+    "id": "ar:crema-de-zanahoria-y-manzana-al-curry",
+    "title": "Crema de zanahoria y manzana al curry \n                         Sopas / Cremas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/crema-de-zanahoria-y-manzana-al-curry",
+    "first_seen": "2026-12-30"
   },
   {
     "id": "ar:crema-de-zapallos-italianos",
@@ -2582,6 +2598,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/veganesa",
     "first_seen": "2026-12-28"
+  },
+  {
+    "id": "ar:vichyssoise-crema-de-puerros",
+    "title": "Vichyssoise (Crema de puerros)  \n                         Sopas / Cremas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/vichyssoise-crema-de-puerros",
+    "first_seen": "2026-12-30"
   },
   {
     "id": "ar:vinagreta",
