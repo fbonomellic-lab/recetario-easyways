@@ -1456,6 +1456,14 @@
     "first_seen": "2026-12-08"
   },
   {
+    "id": "ar:mousse-de-salmon-ahumado",
+    "title": "Mousse de salmón ahumado \n                         Entradas / Salsas / Aperitivos, Nutrirecetas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/mousse-de-salmon-ahumado",
+    "first_seen": "2027-01-01"
+  },
+  {
     "id": "ar:mousse-tenebroso-de-chocolate",
     "title": "Mousse tenebroso de chocolate \n                         Sólo un Paso, Platos para Niños, Postres, Nutrirecetas",
     "country": "AR",
@@ -1470,6 +1478,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/muffins-de-arandanos",
     "first_seen": "2026-10-26"
+  },
+  {
+    "id": "ar:muffins-de-chocolate",
+    "title": "Muffins de chocolate \n                         Masas / Queques / Panes",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/muffins-de-chocolate",
+    "first_seen": "2027-01-01"
   },
   {
     "id": "ar:muffins-de-espinaca",
@@ -1702,6 +1718,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/parfait-de-navidad",
     "first_seen": "2026-11-22"
+  },
+  {
+    "id": "ar:parfait-de-nuez",
+    "title": "Parfait de nuez \n                         Postres, Nuevas",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/parfait-de-nuez",
+    "first_seen": "2027-01-01"
   },
   {
     "id": "ar:pascualina",
@@ -2110,6 +2134,14 @@
     "machine": null,
     "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/quequitos-de-zanahoria",
     "first_seen": "2026-10-30"
+  },
+  {
+    "id": "ar:quiche-de-alcachofas",
+    "title": "Quiche de alcachofas \n                         Platos de Fondo, Platos de Fondo, Vegetarianos",
+    "country": "AR",
+    "machine": null,
+    "source_url": "https://recetas.easyways.com.ar/kitchen-pro/kitchen-pro/quiche-de-alcachofas",
+    "first_seen": "2027-01-01"
   },
   {
     "id": "ar:quiche-de-tomates-cherry-queso-cabra-y-albahaca",
